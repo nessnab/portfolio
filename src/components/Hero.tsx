@@ -7,7 +7,7 @@ export default function Hero() {
             Backend-focused developer
           </p>
 
-          <h1 className="max-w-4xl text-5xl font-semibold leading-[0.95] tracking-[-0.05em] sm:text-6xl md:text-7xl lg:text-8xl">
+          <h1 className="max-w-4xl text-5xl font-semibold leading-[0.95] tracking-[tighter] sm:text-6xl md:text-7xl lg:text-8xl">
             I build practical
             <br />
             web applications.

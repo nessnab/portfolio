@@ -1,14 +1,29 @@
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+
 import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
+// import Footer from "./components/Footer";
+
+import Home from "./pages/Home";
+// import ProjectDetail from "./pages/ProjectDetail";
 
 function App() {
   return (
-    <div className="min-h-screen bg-background text-foreground">
-      <Navbar />
-      <main>
-        <Hero />
-      </main>
-    </div>
+    <BrowserRouter>
+      <div className="min-h-screen bg-background text-foreground">
+        <Navbar />
+
+        <Routes>
+          <Route path="/" element={<Home />} />
+
+          {/* <Route
+            path="/projects/:slug"
+            element={<ProjectDetail />}
+          /> */}
+        </Routes>
+
+        {/* <Footer /> */}
+      </div>
+    </BrowserRouter>
   );
 }
 
