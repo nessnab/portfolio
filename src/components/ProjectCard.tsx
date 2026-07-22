@@ -10,56 +10,74 @@ export default function ProjectCard({
   project,
 }: ProjectCardProps) {
   return (
-    <Link
-      to={`/projects/${project.slug}`}
-      className="group block"
-    >
-      {/* Image */}
-      <div className="aspect-16/10 overflow-hidden rounded-2xl bg-white">
+    <article className="group">
+      {/* Project Image */}
+      <Link
+        to={`/projects/${project.slug}`}
+        className="block aspect-4/3 overflow-hidden rounded-xl bg-white"
+      >
         <img
           src={project.image}
           alt={`${project.title} project preview`}
-          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+          className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
         />
-      </div>
+      </Link>
 
-      {/* Info */}
-      <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
-        <div>
-          <div className="mb-2 flex items-center gap-3">
+      {/* Project Info */}
+      <div className="mt-6">
+        {/* Number + Title */}
+        <div className="flex items-start justify-between gap-4">
+          <div>
             <span className="text-xs font-medium text-muted">
               {project.number}
             </span>
 
-            <h3 className="text-xl font-semibold tracking-tight">
+            <h3 className="mt-2 text-xl font-semibold tracking-tight">
               {project.title}
             </h3>
           </div>
-
-          <p className="max-w-xl text-sm leading-6 text-muted">
-            {project.shortTitle}
-          </p>
         </div>
 
-        <div className="flex items-center gap-2 text-sm font-medium">
-          View case study
-          <ArrowUpRight
-            className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
-          />
-        </div>
-      </div>
+        {/* Description */}
+        <p className="mt-3 text-sm leading-6 text-muted">
+          {project.shortTitle}
+        </p>
 
-      {/* Tech */}
-      <div className="mt-5 flex flex-wrap gap-2">
-        {project.tech.slice(0, 4).map((tech) => (
-          <span
-            key={tech}
-            className="rounded-full border border-border px-3 py-1 text-xs text-muted"
+        {/* Tech */}
+        <div className="mt-5 flex flex-wrap gap-2">
+          {project.tech.map((tech) => (
+            <span
+              key={tech}
+              className="rounded-full border border-border px-2.5 py-1 text-[11px] text-muted"
+            >
+              {tech}
+            </span>
+          ))}
+        </div>
+
+        {/* Links */}
+        <div className="mt-6 flex items-center gap-5">
+          <Link
+            to={`/projects/${project.slug}`}
+            className="inline-flex items-center gap-1.5 text-sm font-medium transition-colors hover:text-accent"
           >
-            {tech}
-          </span>
-        ))}
+            Case study
+            <ArrowUpRight className="h-4 w-4" />
+          </Link>
+
+          {project.live && (
+            <a
+              href={project.live}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-foreground"
+            >
+              Live project
+              <ArrowUpRight className="h-4 w-4" />
+            </a>
+          )}
+        </div>
       </div>
-    </Link>
+    </article>
   );
 }

@@ -26,8 +26,8 @@ export default function Projects() {
           </p>
         </div>
 
-        {/* Project List */}
-        <div className="space-y-24 sm:space-y-32">
+        {/* Project Grid */}
+        <div className="grid gap-x-6 gap-y-16 md:grid-cols-3">
           {projects.map((project) => (
             <ProjectCard
               key={project.slug}

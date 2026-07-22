@@ -9,7 +9,7 @@ export type Project = {
   tech: string[];
   image: string;
   github?: string;
-  live?: string;
+  live: string;
   features: string[];
   challenge: string;
   solution: string;
@@ -45,6 +45,7 @@ export const projects: Project[] = [
       "The goal was to replace a simple manual workflow with a more organized system while keeping the interface fast and easy to use during daily operations.",
     solution:
       "I designed a single-page dashboard that brings orders, services, payments, and business summaries into one workflow, with a mobile-first interface for practical day-to-day use.",
+    live: "https://print-out.vercel.app/"
   },
 
   {
@@ -77,6 +78,7 @@ export const projects: Project[] = [
       "The challenge was designing a structure that could keep team activity organized without turning progress reporting into a complicated task management system.",
     solution:
       "I structured the application around workspaces, projects, and logs, creating a simple flow for teams to record progress while giving managers a clearer overview of ongoing work.",
+    live: "https://monolog-app.vercel.app/",
   },
 
   {
@@ -93,7 +95,7 @@ export const projects: Project[] = [
       "Node.js",
       "Express",
       "MongoDB",
-      "EJS",
+      "React",
       "Tailwind CSS",
       "JWT",
     ],
@@ -109,6 +111,6 @@ export const projects: Project[] = [
       "The application needed a simple interaction model that made tracking habits easy while keeping user data separated and protected.",
     solution:
       "I built a server-rendered application with JWT authentication and MongoDB persistence, allowing users to securely manage their habits and track their progress.",
-    live: "https://your-habitin-url.com",
+    live: "https://habitin.onrender.com/",
   },
 ];
