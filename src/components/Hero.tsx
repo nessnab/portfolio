@@ -6,16 +6,18 @@ export default function Hero() {
           <p className="mb-6 text-sm font-medium uppercase tracking-[0.2em] text-muted">
             Backend-focused developer
           </p>
-
-          <h1 className="max-w-4xl text-5xl font-semibold leading-[0.95] tracking-[tighter] sm:text-6xl md:text-7xl lg:text-8xl">
+          <h2 className="mb-6 text-2xl font-semibold tracking-wider">
+            Hi, I'm Ness
+          </h2>
+          <h1 className="max-w-3xl text-4xl font-semibold leading-[0.95] tracking-[tighter] sm:text-6xl md:text-6xl lg:text-7xl">
             I build practical
+            web applications
             <br />
-            web applications.
+            and backend systems
           </h1>
 
           <p className="mt-8 max-w-xl text-base leading-7 text-muted sm:text-lg">
-            I build practical web applications with a focus on
-            backend systems, APIs, and clean user experiences.
+            I'm a backend-focused developer who enjoys turning ideas into working products—from APIs and databases to the interfaces people actually use.
           </p>
 
           <div className="mt-10 flex flex-wrap items-center gap-5">
@@ -44,11 +46,6 @@ export default function Hero() {
               LinkedIn
             </a>
           </div>
-        </div>
-
-        <div className="mt-20 flex items-center gap-3 text-xs uppercase tracking-[0.2em] text-muted sm:mt-24">
-          <span className="h-px w-8 bg-border" />
-          Scroll to explore
         </div>
       </div>
     </section>
