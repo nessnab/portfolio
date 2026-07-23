@@ -10,8 +10,7 @@ export default function Hero() {
             Hi, I'm Ness
           </h2>
           <h1 className="max-w-2xl text-3xl font-semibold leading-[0.95] tracking-[tighter] sm:text-5xl md:text-5xl lg:text-6xl">
-            I build software that turns business 
-            problems into practical digital products.
+            I turn business problems into practical digital products.
           </h1>
 
           <p className="mt-8 max-w-xl text-base leading-7 text-muted sm:text-lg">
