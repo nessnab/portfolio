@@ -1,7 +1,7 @@
 export default function Hero() {
   return (
     <section className="flex min-h-[calc(100vh-88px)] items-center">
-      <div className="mx-auto w-full max-w-7xl px-6 py-20 sm:px-8 sm:py-24 lg:px-12 lg:py-32">
+      <div className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 sm:py-18 lg:px-12 lg:py-24">
         <div className="max-w-4xl">
           <p className="mb-6 text-sm font-medium uppercase tracking-[0.2em] text-muted">
             Backend-focused developer

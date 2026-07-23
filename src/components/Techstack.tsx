@@ -12,7 +12,7 @@ const technologies = [
 export default function TechStack() {
   return (
     <section className="border-t border-border">
-      <div className="mx-auto w-full max-w-7xl px-6 py-20 sm:px-8 lg:px-12">
+      <div className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-8 lg:px-12">
         <div className="flex flex-col gap-8 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm font-medium uppercase tracking-[0.2em] text-muted">
             Tech I work with

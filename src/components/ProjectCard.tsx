@@ -59,7 +59,7 @@ export default function ProjectCard({
         <div className="mt-6 flex items-center gap-5">
           <Link
             to={`/projects/${project.slug}`}
-            className="inline-flex items-center gap-1.5 text-sm font-medium transition-colors hover:text-accent"
+            className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-foreground"
           >
             Case study
             <ArrowUpRight className="h-4 w-4" />
@@ -73,6 +73,18 @@ export default function ProjectCard({
               className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-foreground"
             >
               Live project
+              <ArrowUpRight className="h-4 w-4" />
+            </a>
+          )}
+
+          {project.github && (
+            <a
+              href={project.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-foreground"
+            >
+              View Source
               <ArrowUpRight className="h-4 w-4" />
             </a>
           )}

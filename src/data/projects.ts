@@ -61,7 +61,8 @@ export const projects: Project[] = [
 
       "It also taught me the importance of keeping the scope focused and prioritizing features that directly solve the user's needs."
     ],
-    live: "https://print-out.vercel.app/"
+    live: "https://print-out.vercel.app/",
+    github: "https://github.com/nessnab/print_out"
   },
 
   {
@@ -108,6 +109,7 @@ export const projects: Project[] = [
       "The project also pushed me to think more carefully about data relationships, API design, authentication, and how backend systems should be structured around the actual needs of users.",
     ],
     live: "https://monolog-app.vercel.app/",
+    github: "https://github.com/nessnab/MonoLog",
   },
 
   {
@@ -154,5 +156,6 @@ export const projects: Project[] = [
       "It also became the foundation for my transition toward backend development, where I became increasingly interested in understanding how applications work behind the scenes.",
     ],
     live: "https://habitin.onrender.com/",
+    github: "https://github.com/nessnab/HabitIn",
   },
 ];

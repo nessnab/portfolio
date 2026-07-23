@@ -1,4 +1,4 @@
-import { Mail, Heart, ArrowUp } from "lucide-react";
+import { Mail, ArrowUp } from "lucide-react";
 import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
 
 export default function Footer() {
@@ -9,7 +9,7 @@ export default function Footer() {
     >
       <div className="mx-auto w-full max-w-7xl px-6 sm:px-8 lg:px-12">
         {/* Contact */}
-        <div className="grid gap-10 py-16 sm:py-20 md:grid-cols-2 md:items-start">
+        <div className="grid gap-10 py-12 sm:py-16 md:grid-cols-2 md:items-start">
           {/* CTA */}
           <div>
             <h2 className="text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">
@@ -66,9 +66,8 @@ export default function Footer() {
         </div>
 
         {/* Bottom */}
-        <div className="flex flex-col gap-4 border-t border-border py-6 text-xs text-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Ness. All rights reserved.</p>
-
+        <div className="flex flex-col items-center gap-4 border-t border-border py-6 text-center text-xs text-muted sm:flex-row sm:justify-between sm:text-left">
+                        
               <button
                 type="button"
                 onClick={() =>
@@ -82,11 +81,7 @@ export default function Footer() {
                 Back to top
                 <ArrowUp className="h-4 w-4" />
               </button>
-
-          <p className="flex items-center gap-2">
-            Built with React & Tailwind CSS
-            <Heart className="h-3.5 w-3.5" />
-          </p>
+          <p>© 2026 Ness. All rights reserved.</p>
         </div>
       </div>
     </footer>

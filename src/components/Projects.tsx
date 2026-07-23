@@ -7,7 +7,7 @@ export default function Projects() {
       id="work"
       className="border-t border-border"
     >
-      <div className="mx-auto w-full max-w-7xl px-6 py-24 sm:px-8 sm:py-32 lg:px-12">
+      <div className="mx-auto w-full max-w-7xl px-6 py-14 sm:px-8 sm:py-14 lg:px-12">
         {/* Section Header */}
         <div className="mb-16 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
           <div>
