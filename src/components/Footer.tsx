@@ -13,7 +13,7 @@ export default function Footer() {
           {/* CTA */}
           <div>
             <h2 className="text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">
-              Have a project in mind?
+              Have a problem worth solving?
             </h2>
 
             <p className="mt-4 text-lg text-muted">
