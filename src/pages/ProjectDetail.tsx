@@ -137,9 +137,11 @@ export default function ProjectDetail() {
               The challenge
             </p>
 
-            <p className="text-lg leading-8">
-              {project.challenge}
-            </p>
+            <div className="space-y-5 text-lg leading-8">
+              {project.challenge.map((paragraph, index) => (
+                <p key={index}>{paragraph}</p>
+              ))}
+            </div>
           </div>
 
           <div>
@@ -147,9 +149,30 @@ export default function ProjectDetail() {
               The solution
             </p>
 
-            <p className="text-lg leading-8">
-              {project.solution}
-            </p>
+            <div className="space-y-5 text-lg leading-8">
+              {project.solution.map((paragraph, index) => (
+                <p key={index}>{paragraph}</p>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+      {/* What I Learned */}
+      <section className="border-t border-border">
+        <div className="mx-auto grid w-full max-w-7xl gap-12 px-6 py-24 sm:px-8 sm:py-32 md:grid-cols-[1fr_2fr] lg:px-12">
+          <p className="text-sm font-medium uppercase tracking-[0.2em] text-muted">
+            What I learned
+          </p>
+
+          <div className="max-w-3xl space-y-6">
+            {project.whatILearned.map((paragraph, index) => (
+              <p
+                key={index}
+                className="text-lg leading-8"
+              >
+                {paragraph}
+              </p>
+            ))}
           </div>
         </div>
       </section>
