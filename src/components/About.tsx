@@ -10,35 +10,29 @@ export default function About() {
             About
           </p>
           <h2 className="text-3xl font-semibold leading-tight tracking-[-0.03em] sm:text-4xl">
-            I build practical web applications with a focus on
-            backend systems, APIs, and clean user experiences.
+            I build software that turns business problems into practical digital products.
           </h2>
         </div>
 
         <div>
 
           <div className="mt-4 space-y-5 text-base leading-7 text-muted">
-            <p>
-              I'm Ness, a developer who enjoys turning ideas into
-              useful, working products.
-            </p>
 
             <p>
-              From internal tools to customer-facing applications,
-              I care about building software that is practical,
-              reliable, and easy to use.
+              I’m Ness, a backend-focused developer interested in the intersection of technology and business—how software can simplify processes, organize information, and help people work more effectively.
             </p>
             <p>
-              I've built projects ranging from habit tracking and team workflow tools to a point-of-sale dashboard for a real-world business. Through these projects, I've worked with Node.js, TypeScript, Express, PostgreSQL, MongoDB, Prisma, and React.
+              With a background in Management and experience building digital products, I approach development from both sides: understanding what a product needs to achieve and figuring out how to build the systems behind it.
             </p>
-
             <p>
-
-              I enjoy the process of figuring out why something doesn't work, tracing problems through a system, and gradually turning a messy problem into a clean solution.
+              I've worked on projects ranging from habit tracking and team workflow management to operational tools for small businesses. Through these projects, I've built experience with backend systems, APIs, databases, and full-stack applications using technologies such as TypeScript, Node.js, PostgreSQL, MongoDB, Prisma, Supabase and React.
             </p>
-
             <p>
-              Currently, I'm looking for opportunities to grow as a backend developer and contribute to products where I can keep learning, building, and solving real problems.
+              I enjoy taking an idea or a messy process and turning it into something structured, functional, and easy to use.
+            </p>
+            
+            <p>
+              I'm currently looking for opportunities where I can contribute to building products that solve meaningful problems while continuing to grow as a backend-focused developer.
             </p>
 
 
