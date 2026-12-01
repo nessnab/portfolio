@@ -14,7 +14,7 @@ export default function Hero() {
           </h1>
 
           <p className="mt-8 max-w-xl text-base leading-7 text-muted sm:text-lg">
-            I’m a backend-focused developer who builds web applications and systems designed around real business needs—from streamlining everyday operations to making information easier to manage and act on.
+            I build web applications and backend systems that help businesses manage operations, organize information, and solve everyday problems. My work focuses on APIs, databases, and full-stack applications built around real user needs.
           </p>
 
           <div className="mt-10 flex flex-wrap items-center gap-5">
