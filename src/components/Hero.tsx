@@ -42,6 +42,12 @@ export default function Hero() {
             >
               LinkedIn
             </a>
+            <a
+              href="/CV_InesNabilla.pdf" download="CV_InesNabilla.pdf"
+              className="inline-flex items-center rounded-full bg-accent px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-accent-hover"
+            >
+              Download CV ↓
+            </a>
           </div>
         </div>
       </div>
