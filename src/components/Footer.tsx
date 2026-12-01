@@ -24,7 +24,7 @@ export default function Footer() {
           {/* Contact Links */}
           <div className="flex flex-col gap-4 md:justify-self-end">
             <a
-              href="https://linkedin.com/in/your-linkedin"
+              href="https://linkedin.com/in/nessnab"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-4 text-sm transition-colors hover:text-accent"
@@ -43,7 +43,7 @@ export default function Footer() {
                 github.com/nessnab
             </a>
             <a
-              href="mailto:your@email.com"
+              href="mailto:nessnab.dev@email.com"
               target="_blank"
               className="flex items-center gap-4 text-sm transition-colors hover:text-accent"
               >
