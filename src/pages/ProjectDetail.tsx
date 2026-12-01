@@ -33,7 +33,8 @@ export default function ProjectDetail() {
     <main>
       {/* Hero */}
       <section>
-        <div className="mx-auto w-full max-w-7xl px-6 py-20 sm:px-8 sm:py-28 lg:px-12">
+        {/* <div className="mx-auto w-full max-w-7xl px-6 py-20 sm:px-8 sm:py-28 lg:px-12"> */}
+        <div className="mx-auto w-full max-w-7xl px-6 pt-8 pb-20 sm:px-8 sm:pt-12 sm:pb-28 lg:px-12">
           <Link
             to="/"
             className="inline-flex items-center gap-2 text-sm text-muted transition-colors hover:text-foreground"
@@ -42,7 +43,7 @@ export default function ProjectDetail() {
             Back to work
           </Link>
 
-          <div className="mt-20 grid gap-12 md:grid-cols-[1fr_300px] md:items-end">
+          <div className="mt-10 grid gap-12 md:grid-cols-[1fr_300px] md:items-end">
             <div>
               <p className="mb-5 text-sm font-medium uppercase tracking-[0.2em] text-muted">
                 {project.number} / {project.role}

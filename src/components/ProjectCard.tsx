@@ -40,7 +40,7 @@ export default function ProjectCard({
 
         {/* Description */}
         <p className="mt-3 text-sm leading-6 text-muted">
-          {project.description}
+          {project.shortTitle}
         </p>
 
         {/* Tech */}
