@@ -4,7 +4,7 @@ export default function Hero() {
       <div className="mx-auto w-full max-w-7xl px-6 py-12 sm:px-8 sm:py-14 lg:px-12 lg:py-16">
         <div className="max-w-4xl">
           <p className="mb-6 text-sm font-medium uppercase tracking-[0.2em] text-muted">
-            Backend-focused developer
+            Backend-focused software engineer
           </p>
           <h2 className="mb-6 text-2xl font-semibold tracking-wider">
             Hi, I'm Ness
